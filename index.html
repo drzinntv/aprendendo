@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pagina inicial</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+   <div class="container">
+    <h1>Boas vindas !</h1>
+    <p>Vamos personalizar sua saudação usando JavaScript</p>
+    <div class="saudacao" id="mensagemSaudacao">Ola, visitante !</div>
+    <button onClick="mudarNome()">Personalizar saudação</button>
+    <p>Visite meu site da <a href="https://www.twitch.tv/adrianovlr" target="_blanck">Twitch</a>.</p>
+   </div>
+
+   <script>
+    function mudarNome(){document.getElementById("mensagemSaudacao").textContent = "Ola, HUDSON"
+
+    }
+    
+   </script>
+</body>
+</html>
